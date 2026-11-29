@@ -44,13 +44,13 @@ Ford Ford универсал 2010 10 5 2010
 
 ### Блок-схема
 
-Исходник схемы для draw.io: [Lab14.drawio](Lab14.drawio)
+### ![Блок-схема программы](Lab14.png)
 
 ---
 
 ## 2. Реализация программы
 
-Исходный код программы: [Lab14_Source.c](Lab14_Source.c)
+Исходный код программы: [Source.c](Source.c)
 
 Пример файла с данными: [cars_example.txt](cars_example.txt)
 
