@@ -25,13 +25,13 @@
 
 ### Блок-схема
 
-Исходник схемы для draw.io: [Lab14_treeMax.drawio](Lab14_treeMax.drawio)
+Исходник схемы для draw.io: [Lab14.drawio](Lab14.drawio)
 
 ---
 
 ## 2. Реализация программы
 
-Исходный код программы: [Lab14_treeMax.c](Lab14_treeMax.c)
+Исходный код программы: [Source.c](Source.c)
 
 ---
 
